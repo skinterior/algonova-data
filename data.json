@@ -41,7 +41,7 @@
     "a20": 620.76
    },
    "replay": {
-    "n": 61,
+    "n": 60,
     "winPct": 75,
     "median20dGrossPct": 6.4
    },
@@ -77,8 +77,8 @@
     "a20": 1309.32
    },
    "replay": {
-    "n": 71,
-    "winPct": 35,
+    "n": 70,
+    "winPct": 36,
     "median20dGrossPct": -3.8
    },
    "date": "2026-12-03"
