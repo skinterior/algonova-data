@@ -1,26 +1,26 @@
 {
- "asof": "2026-12-07",
+ "asof": "2026-12-08",
  "label": "Trade",
  "checks": [
   [
    "Nifty above 200-day average",
    true,
-   "25921 vs 24004"
+   "25935 vs 24005"
   ],
   [
    "Nifty above 20-day average",
    true,
-   "25921 vs 25532"
+   "25935 vs 25577"
   ],
   [
    "India VIX between 12 and 20",
    true,
-   "15.0"
+   "14.4"
   ],
   [
    "Opening gap under 1%",
    true,
-   "+0.11% (last day open vs prior close)"
+   "-0.14% (last day open vs prior close)"
   ],
   [
    "Breadth: 50%+ stocks above 50-day avg",
@@ -31,57 +31,57 @@
  "signals": [
   {
    "sym": "KOTAKBANK",
-   "mom6m": 37.2,
-   "ref": 522.4,
+   "mom6m": 37.7,
+   "ref": 518.8,
    "qty": 0,
-   "stop": 480.61,
+   "stop": 477.3,
    "alertLevels": {
-    "a10": 574.64,
-    "a15": 600.76,
-    "a20": 626.88
+    "a10": 570.68,
+    "a15": 596.62,
+    "a20": 622.56
    },
    "replay": {
-    "n": 59,
+    "n": 60,
     "winPct": 75,
-    "median20dGrossPct": 6.9
+    "median20dGrossPct": 7.1
    },
-   "date": "2026-12-07"
-  },
-  {
-   "sym": "ICICIBANK",
-   "mom6m": 33.1,
-   "ref": 1652.2,
-   "qty": 0,
-   "stop": 1520.02,
-   "alertLevels": {
-    "a10": 1817.42,
-    "a15": 1900.03,
-    "a20": 1982.64
-   },
-   "replay": {
-    "n": 27,
-    "winPct": 19,
-    "median20dGrossPct": -4.9
-   },
-   "date": "2026-12-07"
+   "date": "2026-12-08"
   },
   {
    "sym": "HCLTECH",
-   "mom6m": 31.9,
-   "ref": 1512.0,
+   "mom6m": 37.3,
+   "ref": 1555.0,
    "qty": 0,
-   "stop": 1391.04,
+   "stop": 1430.6,
    "alertLevels": {
-    "a10": 1663.2,
-    "a15": 1738.8,
-    "a20": 1814.4
+    "a10": 1710.5,
+    "a15": 1788.25,
+    "a20": 1866.0
    },
    "replay": {
-    "n": 15,
-    "winPct": 53,
-    "median20dGrossPct": 0.4
+    "n": 16,
+    "winPct": 56,
+    "median20dGrossPct": 1.0
    },
-   "date": "2026-12-07"
+   "date": "2026-12-08"
+  },
+  {
+   "sym": "ICICIBANK",
+   "mom6m": 33.2,
+   "ref": 1666.5,
+   "qty": 0,
+   "stop": 1533.18,
+   "alertLevels": {
+    "a10": 1833.15,
+    "a15": 1916.47,
+    "a20": 1999.8
+   },
+   "replay": {
+    "n": 28,
+    "winPct": 21,
+    "median20dGrossPct": -4.7
+   },
+   "date": "2026-12-08"
   }
  ],
  "replayMethod": "Setup = symbol in daily 6m-momentum top3 among universe members above their own 50dma, computed from close of day t. Entry at close t+1 (signal is only knowable after close t), exit at close 20 trading days later. GROSS of costs and slippage - the app applies 0.25% cost at open in paper P&L. A symbol can qualify on many consecutive days, so windows overlap and n overstates the number of independent bets. winPct = share of windows with positive GROSS return over 20 trading days; it is NOT the odds of hitting an alert level and NOT an expected profit. Small sample, 2y Yahoo data only.",
